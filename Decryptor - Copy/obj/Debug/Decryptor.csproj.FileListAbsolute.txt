@@ -1,0 +1,24 @@
+C:\Users\am\OneDrive\Desktop\Decryptor\bin\Debug\Decryptor.exe.config
+C:\Users\am\OneDrive\Desktop\Decryptor\bin\Debug\Decryptor.exe
+C:\Users\am\OneDrive\Desktop\Decryptor\bin\Debug\Decryptor.pdb
+C:\Users\am\OneDrive\Desktop\Decryptor\bin\Debug\Guna.UI2.dll
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.csproj.AssemblyReference.cache
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.Form1.resources
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.Properties.Resources.resources
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.csproj.GenerateResource.cache
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.csproj.CoreCompileInputs.cache
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.csproj.CopyComplete
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.exe
+C:\Users\am\OneDrive\Desktop\Decryptor\obj\Debug\Decryptor.pdb
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\bin\Debug\Decryptor.exe.config
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\bin\Debug\Decryptor.exe
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\bin\Debug\Decryptor.pdb
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\bin\Debug\Guna.UI2.dll
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.csproj.AssemblyReference.cache
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.Form1.resources
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.Properties.Resources.resources
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.csproj.GenerateResource.cache
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.csproj.CoreCompileInputs.cache
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.csproj.CopyComplete
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.exe
+C:\Users\am\OneDrive\Desktop\Decryptor - Copy\obj\Debug\Decryptor.pdb
